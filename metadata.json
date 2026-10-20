@@ -1,0 +1,8 @@
+{
+  "name": "Cinevane — 5-Star Reviews for 11 Crafts of Cinema",
+  "description": "An NLP-driven cinema analysis platform that deconstructs unstructured audience and critic reviews into interpretable 1–5 star scorecards across 11 discrete crafts of filmmaking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
